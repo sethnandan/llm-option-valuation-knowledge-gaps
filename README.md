@@ -2,7 +2,7 @@
 
 **Abhinav Arora, Nandan Seth, Min Heo** (Columbia University) and **Neisarg Dave** (Independent Researcher)
 
-AAAI 2027 FinFM Workshop. [Paper (PDF)](what_the_trading_desk_knows.pdf) · [OpenReview](https://openreview.net/forum?id=bo01zw92SD)
+AAAI 2027 FinFM Workshop. [Paper (PDF)](what_the_trading_desk_knows.pdf)
 
 ## TL;DR
 
